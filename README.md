@@ -70,6 +70,10 @@ The project still failed on some nuanced cases. For example, the local scoring m
 
 ## Artifact Snapshot
 
+App screenshot:
+
+![Supplier Quote Evaluator app screenshot](app_screenshot.png)
+
 Example input:
 
 ```text
